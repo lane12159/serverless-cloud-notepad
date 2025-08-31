@@ -1,8 +1,8 @@
-name = "cloud-notepad"
+name = "paste"
 main = "src/index.js"
 compatibility_date = "2022-05-13"
 
 kv_namespaces = [
-  { binding = "NOTES", id = "<NOTES_KV_BINDING_ID>" },
-  { binding = "SHARE", id = "<SHARE_KV_BINDING_ID>" }
+  { binding = "NOTES", id = "de037145ed274a56a93bd13058153d00" },
+  { binding = "SHARE", id = "19f47e932d144d01a413b787f64d7ef4" }
 ]
